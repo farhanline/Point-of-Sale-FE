@@ -10,7 +10,7 @@ const user = JSON.parse(
     class="saldo-box"
     v-if="user && user.saldo !== undefined"
   >
-    💰 Saldo:
+    Saldo:
     Rp {{ Number(user.saldo).toLocaleString() }}
   </div>
 

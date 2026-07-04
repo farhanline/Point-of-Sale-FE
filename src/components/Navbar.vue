@@ -37,7 +37,7 @@ onMounted(async () => {
 
   <div class="navbar">
 
-    <h1>Warteg Kahfi Jaya</h1>
+    <h1>KASIR</h1>
 
     <div
       class="saldo-card"

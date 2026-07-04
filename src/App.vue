@@ -1,19 +1,7 @@
 <script setup>
-import { ref } from "vue";
-import Navbar from "./components/Navbar.vue";
-import Kasir from "./pages/Kasir.vue";
-import Login from "./pages/Login.vue";
-
-const token = localStorage.getItem("token");
+import { RouterView } from "vue-router";
 </script>
 
 <template>
-  <div v-if="!token">
-    <Login />
-  </div>
-
-  <div v-else>
-    <Navbar />
-    <Kasir />
-  </div>
+  <RouterView />
 </template>
